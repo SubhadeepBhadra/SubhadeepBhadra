@@ -2,6 +2,8 @@
 
 ![Subhadeep Bhadra — AI engineering](assets/banner.svg)
 
+<img src="assets/avatar.svg" width="88" alt="SB professional monogram"/>
+
 **AI/ML Developer · Generative AI · Python Engineering**
 
 *“Learn deeply. Build intelligently. Create measurable impact.”*
@@ -81,7 +83,7 @@
 <img src="https://github-readme-stats.vercel.app/api?username=SubhadeepBhadra&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;title_color=60a5fa&amp;text_color=cbd5e1&amp;icon_color=38bdf8" alt="GitHub statistics" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SubhadeepBhadra&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark" alt="Repository languages" height="165"/>
 
-![Night owl coding activity](assets/owl.svg)
+![Animated night owl coding activity](assets/owl.svg)
 
 <img src="https://streak-stats.demolab.com?user=SubhadeepBhadra&amp;theme=github-dark-blue&amp;hide_border=true" alt="Contribution streak"/>
 
